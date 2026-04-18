@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detex - Central de Acceso Rápida</title>
+    <style>
+        /* Colores extraídos de la imagen */
+        :root {
+            --fondo-naranja: #d97d1e; /* El naranja vibrante del fondo */
+            --boton-crema: #f5e6d3;  /* El color claro de los botones */
+            --texto-oscuro: #5a5a5a;  /* Gris oscuro para el texto del botón */
+        }
+
+        body {
+            background-color: var(--fondo-naranja);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: white; /* Color de texto general */
+        }
+
+        .container {
+            width: 100%;
+            max-width: 400px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Saqué el logo placeholder (el redondel) */
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 5px;
+            margin-top: 0; /* Ajuste para compensar la falta de logo */
+        }
+
+        p {
+            font-size: 15px;
+            margin-bottom: 35px;
+            line-height: 1.4;
+            opacity: 0.9; /* Un toque de transparencia */
+        }
+
+        .link-button {
+            display: flex; /* Para alinear emojis y texto */
+            justify-content: space-between; /* Emojis a los lados, texto al centro */
+            align-items: center;
+            background-color: var(--boton-crema);
+            color: var(--texto-oscuro);
+            text-decoration: none;
+            padding: 18px 25px;
+            margin-bottom: 15px;
+            border-radius: 12px;
+            font-weight: 500;
+            font-size: 16px;
+            transition: transform 0.2s, background-color 0.2s;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .link-button:active {
+            transform: scale(0.98);
+            background-color: #ede0cf;
+        }
+
+        /* Estilo para los tres puntitos del costado */
+        .dots {
+            color: #b5a48e; /* Crema más oscuro */
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <h1>Detex</h1>
+        <p>Fire detection. Su seguridad descansa sobre nuestra experiencia 🔥🚨</p>
+
+        <a href="https://wa.me/5491170594879?text=Hola%20quiero%20más%20información%20sobre:" class="link-button" target="_blank">
+            <span>💬 Contactate | WhatsApp</span> <span class="dots">⋮</span>
+        </a>
+
+        <a href="http://detex.ar/?utm_source=ig&utm_medium=social&utm_content=link_in_bio" class="link-button" target="_blank">
+            <span>🌐 Conocenos | Nuestra web</span> <span class="dots">⋮</span>
+        </a>
+
+        <a href="https://tr.ee/DhxKOP0UHk" class="link-button" target="_blank">
+            <span>🤝 Seguinos | LinkedIn</span> <span class="dots">⋮</span>
+        </a>
+
+        <a href="https://www.tiktok.com/@detex.ok" class="link-button" target="_blank">
+            <span>🎵 Seguinos | TikTok</span> <span class="dots">⋮</span>
+        </a>
+
+    </div>
+
+</body>
+</html>
